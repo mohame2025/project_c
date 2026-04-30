@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Users\\Mohamed\\visual  studo\\test_5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9814477A-867A-490D-BFD2-CB554589EF5E}|test_5\\test_5.vcxproj|D:\\Users\\Mohamed\\visual  studo\\test_5\\test_5\\test_5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9814477A-867A-490D-BFD2-CB554589EF5E}|test_5\\test_5.vcxproj|solutionrelative:test_5\\test_5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "test_5.cpp",
+              "DocumentMoniker": "D:\\Users\\Mohamed\\visual  studo\\test_5\\test_5\\test_5.cpp",
+              "RelativeDocumentMoniker": "test_5\\test_5.cpp",
+              "ToolTip": "D:\\Users\\Mohamed\\visual  studo\\test_5\\test_5\\test_5.cpp*",
+              "RelativeToolTip": "test_5\\test_5.cpp*",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAcwAkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-27T14:45:15.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
